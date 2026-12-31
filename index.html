@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tutti Lolly links</title>
+<meta name="description" content="Tutti Lolly: fruity lollipops, made in Egypt and exported abroad. Order on WhatsApp, Instagram, website and importer inquiries.">
+<meta name="theme-color" content="#cf0a10">
+<link rel="icon" href="logo.jpg">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Baloo+Bhaijaan+2:wght@500;700;800&display=swap">
+<style>
+:root{--red:#cf0a10;--ink:#4d0004;--sun:#ffd32e;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--red);color:var(--ink);color-scheme:light;font:500 17px/1.5 "Baloo Bhaijaan 2",system-ui,sans-serif;overflow-x:clip}
+main{max-width:520px;margin:auto;padding:0 16px 32px;position:relative}
+a,button{font:inherit;color:inherit}
+:focus-visible{outline:4px solid var(--white);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<main>
+<style>
+#lang{position:absolute;top:14px;inset-inline-end:16px;z-index:2;min-height:44px;padding:0 18px;border:0;border-radius:22px;background:var(--white);font-weight:700;cursor:pointer}
+h1{margin:0 -16px;line-height:0}
+h1 img{width:100%;height:auto;-webkit-mask:linear-gradient(#000 88%,transparent),linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);-webkit-mask-composite:source-in;mask:linear-gradient(#000 88%,transparent),linear-gradient(90deg,transparent,#000 9%,#000 91%,transparent);mask-composite:intersect}
+.sub{text-wrap:balance;color:var(--white);margin:0 auto 22px;text-align:center;font-size:19px;max-width:24em}
+</style>
+<button id="lang" type="button" lang="ar">عربي</button>
+<h1><img src="logo.jpg" width="1040" height="955" alt="Tutti Lolly"></h1>
+<p class="sub" data-ar="مصاصات بطعم الفواكه، صناعة مصرية وبنصدّرها لبرّه">Fruity lollipops, made in Egypt and exported abroad</p>
+
+<style>
+nav{display:grid;gap:12px}
+nav a{display:flex;align-items:center;gap:14px;min-height:72px;padding:10px 18px;border-radius:36px;background:var(--white);text-decoration:none;box-shadow:0 6px 0 #8a0005;transition:transform .12s,box-shadow .12s}
+nav a:hover{transform:translateY(2px);box-shadow:0 4px 0 #8a0005}
+nav a:active{transform:translateY(6px);box-shadow:none}
+nav a.main{background:var(--sun)}
+nav svg{flex:none;width:32px;height:32px;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+nav b{display:block;font-size:19px;line-height:1.25}
+nav small{display:block;font-size:15px;line-height:1.35;overflow-wrap:anywhere}
+footer{color:var(--white);margin-top:30px;text-align:center;font-size:15px}
+</style>
+<nav aria-label="Links">
+<a class="main" id="wa" target="_blank" rel="noopener" href="https://wa.me/201554050642?text=Hello%20Tutti%20Lolly%2C%20I%20would%20like%20to%20order.%20My%20city%20and%20quantity%3A%20">
+<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20l1.3-4A8.5 8.5 0 1 1 8.500 19z"/><path d="M8.500 11h7M8.500 14h4"/></svg>
+<span><b data-ar="اطلب على واتساب">Order on WhatsApp</b><small data-ar="ابعتلنا مدينتك والكمية">Send us your city and quantity</small></span></a>
+<a target="_blank" rel="noopener" href="https://www.instagram.com/tuttilolly/">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.200 6.800h.01"/></svg>
+<span><b data-ar="إنستجرام">Instagram</b><small><bdi>@tuttilolly</bdi></small></span></a>
+<a target="_blank" rel="noopener" href="https://egygulf-foods.com">
+<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c5 5 5 13 0 18M12 3c-5 5-5 13 0 18"/></svg>
+<span><b data-ar="موقع الشركة">Company website</b><small><bdi>egygulf-foods.com</bdi></small></span></a>
+<a href="mailto:export@egygulf-foods.com?subject=Tutti%20Lolly%20import%20inquiry">
+<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>
+<span><b data-ar="للمستوردين">For importers</b><small><bdi>export@egygulf-foods.com</bdi></small></span></a>
+</nav>
+<footer data-ar="توتي لولي من إيجي جالف فودز">Tutti Lolly by EgyGulf Foods</footer>
+</main>
+<script>
+{
+const btn=document.getElementById('lang'),els=[...document.querySelectorAll('[data-ar]')];
+els.forEach(e=>e.dataset.en=e.textContent);
+const msg={en:'Hello Tutti Lolly, I would like to order. My city and quantity: ',ar:'أهلاً توتي لولي، عايز أطلب. مدينتي والكمية: '};
+const set=l=>{
+  document.documentElement.lang=l;document.documentElement.dir=l==='ar'?'rtl':'ltr';
+  els.forEach(e=>e.textContent=e.dataset[l]);
+  btn.textContent=l==='ar'?'English':'عربي';btn.lang=l==='ar'?'en':'ar';
+  document.getElementById('wa').href='https://wa.me/201554050642?text='+encodeURIComponent(msg[l]);
+  try{localStorage.setItem('tl-lang',l)}catch{}
+};
+btn.addEventListener('click',()=>set(document.documentElement.lang==='ar'?'en':'ar'));
+let l='';try{l=localStorage.getItem('tl-lang')}catch{}
+if(l==='ar')set('ar');
+}
+</script>
+</body>
+</html>
